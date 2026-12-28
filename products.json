@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 09:55 UTC",
+  "generated_at": "2026-12-28 12:34 UTC",
   "has_real_affiliate_tag": true,
   "count": 3,
   "items": [
@@ -10,8 +10,18 @@
       "category": "kitchen",
       "image_url": "https://m.media-amazon.com/images/I/61sMwj6dOCL._AC_SL1500_.jpg",
       "buy_url": "https://www.amazon.com/dp/B07VLBVQBP?tag=homegadgetl04-20&ascsubtag=v7_bio",
-      "short_url": "https://www.youtube.com/shorts/E9GDLwBA_W0",
-      "published_at": "2026-12-28 01:06:04"
+      "short_url": "https://www.youtube.com/shorts/qM9KrWX4NqU",
+      "published_at": "2026-12-28 12:33:44"
+    },
+    {
+      "video_id": 3,
+      "product_id": 8,
+      "title": "192 PCS Cable Management Kit 4 Wire Organizer Sleeve",
+      "category": "tech_accessories",
+      "image_url": "https://m.media-amazon.com/images/I/81F7bTfj+4L._AC_SL1500_.jpg",
+      "buy_url": "https://www.amazon.com/dp/B0B687J37D?tag=homegadgetl04-20&ascsubtag=v3_bio",
+      "short_url": "https://www.youtube.com/shorts/pl-Mipt11F0",
+      "published_at": "2026-12-28 12:33:40"
     },
     {
       "video_id": 6,
@@ -22,16 +32,6 @@
       "buy_url": "https://www.amazon.com/dp/B0764HS4SL?tag=homegadgetl04-20&ascsubtag=v6_bio",
       "short_url": "https://www.youtube.com/shorts/-UPdVC_2uWo",
       "published_at": "2026-12-27 13:37:27"
-    },
-    {
-      "video_id": 3,
-      "product_id": 8,
-      "title": "192 PCS Cable Management Kit 4 Wire Organizer Sleeve",
-      "category": "tech_accessories",
-      "image_url": "https://m.media-amazon.com/images/I/81F7bTfj+4L._AC_SL1500_.jpg",
-      "buy_url": "https://www.amazon.com/dp/B0B687J37D?tag=homegadgetl04-20&ascsubtag=v3_bio",
-      "short_url": "https://www.youtube.com/shorts/x2qrJqRuBKQ",
-      "published_at": "2026-12-27 08:20:40"
     }
   ]
 }
