@@ -1,8 +1,18 @@
 {
-  "generated_at": "2026-12-30 08:06 UTC",
+  "generated_at": "2026-12-31 09:28 UTC",
   "has_real_affiliate_tag": true,
-  "count": 6,
+  "count": 7,
   "items": [
+    {
+      "video_id": 12,
+      "product_id": 7,
+      "title": "Angry Mama Microwave Cleaner, Vinegar and Water Steam Tool (Green)",
+      "category": "kitchen",
+      "image_url": "https://m.media-amazon.com/images/I/51cnApQwKzL._AC_SL1000_.jpg",
+      "buy_url": "https://www.amazon.com/dp/B08SBTP9DQ?tag=homegadgetl04-20&ascsubtag=v12_bio",
+      "short_url": "https://www.youtube.com/shorts/52Zx7PUj9-0",
+      "published_at": "2026-12-31 04:01:50"
+    },
     {
       "video_id": 10,
       "product_id": 26,
